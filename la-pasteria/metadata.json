@@ -1,0 +1,5 @@
+{
+  "name": "La Pasteria",
+  "description": "Una webapp premium de delivery de comidas con estética moderna, autenticación Supabase y panel de administración.",
+  "requestFramePermissions": []
+}
